@@ -1,0 +1,87 @@
+/* --- BASE --- */
+body {
+  background-color: #F7F9FC; /* Un gris très clair pour le fond de page */
+  color: #575F7D;            /* Gris foncé pour le texte (plus doux que le noir pur) */
+  font-family: 'Lora', serif; /* Police élégante pour le texte */
+  font-size: 18px;
+  line-height: 1.6;          /* Espace entre les lignes pour aérer */
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif; /* Police plus carrée pour les titres */
+  font-weight: bold;
+  color: #2B2D42;
+}
+
+a {
+  text-decoration: none;
+  color: #6166f5;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #3b3ebd;
+}
+
+/* --- LAYOUT (MISE EN PAGE) --- */
+.container {
+  width: 700px;   /* Largeur de ton contenu */
+  margin: 0 auto; /* La technique magique pour CENTRER le bloc au milieu de la page */
+}
+
+/* --- LA CARTE BLANCHE --- */
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1); /* L'ombre portée pour l'effet "carte" */
+  border-radius: 4px;      /* Coins arrondis */
+  margin: 20px 0px;        /* Espace au-dessus et en-dessous de chaque carte */
+  text-align: center;      /* Centre tout le texte et l'image à l'intérieur */
+}
+
+/* --- IMAGE DE PROFIL --- */
+.img-circle {
+  border-radius: 50%; /* Rend l'image parfaitement ronde */
+  width: 150px;       /* Taille de l'image */
+  height: 150px;
+  object-fit: cover;  /* Évite que l'image soit écrasée si elle n'est pas carrée */
+  margin-bottom: 20px;
+}
+
+/* --- BOUTON --- */
+.btn-blue {
+  background-color: #6166f5;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+  display: inline-block; /* Nécessaire pour que le padding fonctionne bien sur un lien */
+  margin-top: 20px;
+}
+
+.btn-blue:hover {
+  background-color: #3b3ebd; /* Changement de couleur au survol */
+  color: white;
+}
+/* --- LISTE HORIZONTALE (Réseaux Sociaux) --- */
+
+.list-inline {
+  list-style: none;   /* Enlève les petits points noirs */
+  padding-left: 0;    /* Enlève le décalage à gauche */
+  text-align: center; /* Assure que tout reste bien au milieu */
+}
+
+.list-inline li {
+  display: inline-block; /* C'EST LA CLE : force l'affichage à l'horizontale */
+  margin: 0px 15px;      /* Ajoute de l'espace entre chaque logo */
+}
+
+.list-inline i {
+  font-size: 50px;       /* Grossit les logos */
+  color: #333;           /* Couleur grise par défaut */
+  transition: color 0.3s ease;
+}
+
+.list-inline i:hover {
+  color: #6166f5;        /* Change de couleur quand tu passes la souris dessus */
+}
